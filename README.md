@@ -17,7 +17,7 @@ Record-level consent, a hash-chained access audit, and AI-Vaidya: a retrieval se
 signs, de-identifies text before any model provider, and is scored against a golden retrieval set. 112 test files, E2E, load and
 soak tests. Validated on synthetic data; not production-ready, and the repo says so.
 
-**[Seva Setu, agent-ready](https://github.com/sunildhakad01/sewasetu-assistant)** — AI assistants on a government pension portal, through MCP  
+**[Seva Setu, agent-ready](https://github.com/sunildhakad01/sewasetu-assistant)** — AI assistants on a government pension portal, through MCP · [Live demo](https://35-224-187-195.sslip.io/)  
 Python · Flask · MCP (streamable HTTP) · OAuth · PostgreSQL · Docker · Caddy  
 Two MCP servers (citizen, block officer) that sign in through the portal's own OAuth and have no database access of their
 own. A persona-driven eval suite passes 31/31 scenarios and 159/159 checks against the live deployment.
@@ -30,6 +30,15 @@ Trained on Flickr8k + Flickr30k (31,783 images); greedy and beam-search decoding
 Python · FastAPI · SQLite · Kotak NEO API  
 Indicator, option-chain and breadth modules vote into one confluence signal; a walk-forward backtester reports
 cost-adjusted, out-of-sample statistics only. Order placement is hard-disabled by default.
+
+**[Somato3D](https://github.com/sunildhakad01/Somato3D)** — browser-based 3D anatomy atlas · [Live demo](https://sunildhakad01.github.io/Somato3D/)  
+JavaScript · Three.js · WebGL 2 · Vite  
+2,500+ named structures from the Z-Anatomy / BodyParts3D models, seven toggleable layers, cross-section slicing, and 876
+exercises mapped to the muscles they recruit.
+
+**[StockGyan](https://github.com/sunildhakad01/StockGyan--Stock-price-prediction-using-ML)** — stock dashboard, interface prototype · [Live demo](https://sunildhakad01.github.io/StockGyan--Stock-price-prediction-using-ML/)  
+React · TypeScript · Tailwind CSS · Vite  
+Interactive price charts and multi-horizon forecast panels. Prices and forecasts are currently simulated, not model output.
 
 ---
 
