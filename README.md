@@ -52,4 +52,4 @@ cost-adjusted, out-of-sample statistics only. Order placement is hard-disabled b
 
 ---
 
-[Portfolio](https://sunildhakad01.github.io) · [Google Scholar](https://scholar.google.com/citations?user=pIGQTKoAAAAJ) · [ORCID](https://orcid.org/0009-0001-5793-9348) · [LinkedIn](https://www.linkedin.com/in/sunil-dhakad-a57381311) · [sunildhak3394@gmail.com](mailto:sunildhak3394@gmail.com)
+[Portfolio](https://sunildhakad01.github.io) · [Google Scholar](https://scholar.google.com/citations?user=pIGQTKoAAAAJ) · [ORCID](https://orcid.org/0009-0001-5793-9348) · [LinkedIn](https://www.linkedin.com/in/sunil-dhakad) · [sunildhak3394@gmail.com](mailto:sunildhak3394@gmail.com)
