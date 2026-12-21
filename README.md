@@ -1,0 +1,51 @@
+### Sunil Dhakad
+
+AI/ML engineer. I build intelligent systems — and the evidence that they work.
+
+B.Tech, Artificial Intelligence & Data Science, MITS-DU Gwalior · Co-founder, MediVault Technologies
+
+I care about the parts of AI work that don't show up in a demo: retrieval that is measured against a golden set, access
+control that is enforced in the database, and evaluations that are allowed to fail.
+
+---
+
+#### Selected work
+
+**[MediVault](https://github.com/sunildhakad01/MediVault-AI-Integrated-health)** — patient-controlled health records with a clinical AI assistant  
+Express 5 · Next.js 15 · PostgreSQL 17 (row-level security) · Valkey · BullMQ · RAG  
+Record-level consent, a hash-chained access audit, and AI-Vaidya: a retrieval service that only answers requests the API
+signs, de-identifies text before any model provider, and is scored against a golden retrieval set. 112 test files, E2E, load and
+soak tests. Validated on synthetic data; not production-ready, and the repo says so.
+
+**[Seva Setu, agent-ready](https://github.com/sunildhakad01/sewasetu-assistant)** — AI assistants on a government pension portal, through MCP  
+Python · Flask · MCP (streamable HTTP) · OAuth · PostgreSQL · Docker · Caddy  
+Two MCP servers (citizen, block officer) that sign in through the portal's own OAuth and have no database access of their
+own. A persona-driven eval suite passes 31/31 scenarios and 159/159 checks against the live deployment.
+
+**[Image captioning](https://github.com/sunildhakad01/Automatic_image_captioning_project_CNN_LSTM)** — DenseNet201 encoder, BiLSTM decoder  
+PyTorch · CUDA · Streamlit  
+Trained on Flickr8k + Flickr30k (31,783 images); greedy and beam-search decoding; BLEU-1…4 evaluation.
+
+**[Dhakad Pro Trading](https://github.com/sunildhakad01/Dhakad-trading)** — options analytics for NSE/BSE  
+Python · FastAPI · SQLite · Kotak NEO API  
+Indicator, option-chain and breadth modules vote into one confluence signal; a walk-forward backtester reports
+cost-adjusted, out-of-sample statistics only. Order placement is hard-disabled by default.
+
+---
+
+#### Working across
+
+**AI & ML** — PyTorch, model evaluation (BLEU, recall@k, MRR, held-out sensitivity)  
+**Retrieval & agents** — RAG (hybrid retrieval, reranking, RAPTOR), embeddings, MCP servers, tool use, text-to-SQL guards  
+**Backend** — Node.js/TypeScript (Express), Python (Flask, FastAPI), REST API design, auth, queues  
+**Data** — PostgreSQL (RLS, migrations, triggers), SQL, Prisma, Valkey/Redis  
+**Infrastructure** — Docker Compose, Caddy, GitHub Actions, Prometheus/Grafana, Playwright, k6
+
+---
+
+<!-- PUBLICATIONS: add only after title, venue, year, DOI and status are confirmed.
+#### Research
+- Title — Authors. *Venue*, Year. [DOI](...) · status
+-->
+
+[LinkedIn](https://www.linkedin.com/in/sunil-dhakad-a57381311) · <!-- [Portfolio](https://...) · [Email](mailto:...) -->
