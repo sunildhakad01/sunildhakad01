@@ -43,9 +43,13 @@ cost-adjusted, out-of-sample statistics only. Order placement is hard-disabled b
 
 ---
 
-<!-- PUBLICATIONS: add only after title, venue, year, DOI and status are confirmed.
 #### Research
-- Title — Authors. *Venue*, Year. [DOI](...) · status
--->
+
+- **AI-Based Fault Detection and Feature Selection for Reliable Operation of PV-Based Industrial Microgrids**  
+  R. Rangawat, A. A. Ansari, **S. Dhakad**, N. Tolia · *IEEE SEFET 2026* · [doi:10.1109/SEFET69291.2026.11687182](https://doi.org/10.1109/SEFET69291.2026.11687182)
+- **Resilient IoT V2G Architecture with Degradation-Aware Scheduling and Intermittent Connectivity Support**  
+  A. A. Ansari, R. Rangawat, **S. Dhakad** · *IEEE RESEM 2026* · [doi:10.1109/RESEM70152.2026.11721690](https://doi.org/10.1109/RESEM70152.2026.11721690)
+
+---
 
 [Portfolio](https://sunildhakad01.github.io) · [Google Scholar](https://scholar.google.com/citations?user=pIGQTKoAAAAJ) · [ORCID](https://orcid.org/0009-0001-5793-9348) · [LinkedIn](https://www.linkedin.com/in/sunil-dhakad-a57381311) · [sunildhak3394@gmail.com](mailto:sunildhak3394@gmail.com)
