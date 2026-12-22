@@ -26,6 +26,11 @@ own. A persona-driven eval suite passes 31/31 scenarios and 159/159 checks again
 PyTorch · CUDA · Streamlit  
 Trained on Flickr8k + Flickr30k (31,783 images); greedy and beam-search decoding; BLEU-1…4 evaluation.
 
+**[EpiSense](https://github.com/sunildhakad01/EpiSense)** — monthly dengue forecasts for Kerala's 14 districts · [Live demo](https://sunildhakad01-episense-app-q7mhup.streamlit.app/)  
+Python · XGBoost · pandas · Streamlit  
+24% lower RMSE than a "same as last month" baseline over 336 walk-forward forecasts (2024–2025). The gain comes from 2024; in
+2025 the baseline was slightly ahead, and the repo says so.
+
 **[Dhakad Pro Trading](https://github.com/sunildhakad01/Dhakad-trading)** — options analytics for NSE/BSE  
 Python · FastAPI · SQLite · Kotak NEO API  
 Indicator, option-chain and breadth modules vote into one confluence signal; a walk-forward backtester reports
@@ -44,7 +49,7 @@ Interactive price charts and multi-horizon forecast panels. Prices and forecasts
 
 #### Working across
 
-**AI & ML** — PyTorch, model evaluation (BLEU, recall@k, MRR, held-out sensitivity)  
+**AI & ML** — PyTorch, XGBoost, time-series forecasting, model evaluation (BLEU, recall@k, MRR, held-out sensitivity)  
 **Retrieval & agents** — RAG (hybrid retrieval, reranking, RAPTOR), embeddings, MCP servers, tool use, text-to-SQL guards  
 **Backend** — Node.js/TypeScript (Express), Python (Flask, FastAPI), REST API design, auth, queues  
 **Data** — PostgreSQL (RLS, migrations, triggers), SQL, Prisma, Valkey/Redis  
