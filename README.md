@@ -26,6 +26,12 @@ own. A persona-driven eval suite passes 31/31 scenarios and 159/159 checks again
 PyTorch · CUDA · Streamlit  
 Trained on Flickr8k + Flickr30k (31,783 images); greedy and beam-search decoding; BLEU-1…4 evaluation.
 
+**[SentiNel](https://github.com/sunildhakad01/SentiNel)** — fraud detection that adapts when fraud patterns change · [Live demo](https://sunildhakad01.github.io/SentiNel/)  
+Python · XGBoost · River · FastAPI · React · Pyodide  
+Online learning, drift detection on delayed labels, and retrained models that must beat the current one to replace it. After
+sudden drift, PR-AUC is 0.434 against 0.093 for a frozen model. Payments and costs are simulated; with recurring drift it cost
+7% more than the frozen model, and the repo says so.
+
 **[EpiSense](https://github.com/sunildhakad01/EpiSense)** — monthly dengue forecasts for Kerala's 14 districts · [Live demo](https://sunildhakad01-episense-app-q7mhup.streamlit.app/)  
 Python · XGBoost · pandas · Streamlit  
 24% lower RMSE than a "same as last month" baseline over 336 walk-forward forecasts (2024–2025). The gain comes from 2024; in
@@ -49,7 +55,7 @@ Interactive price charts and multi-horizon forecast panels. Prices and forecasts
 
 #### Working across
 
-**AI & ML** — PyTorch, XGBoost, time-series forecasting, model evaluation (BLEU, recall@k, MRR, held-out sensitivity)  
+**AI & ML** — PyTorch, XGBoost, online learning, drift detection, time-series forecasting, model evaluation (BLEU, recall@k, MRR, held-out sensitivity)  
 **Retrieval & agents** — RAG (hybrid retrieval, reranking, RAPTOR), embeddings, MCP servers, tool use, text-to-SQL guards  
 **Backend** — Node.js/TypeScript (Express), Python (Flask, FastAPI), REST API design, auth, queues  
 **Data** — PostgreSQL (RLS, migrations, triggers), SQL, Prisma, Valkey/Redis  
