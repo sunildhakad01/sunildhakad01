@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="At a glance: 2 IEEE papers published, 2 works accepted, 8 featured projects, 5 live demos.">
+<title>At a glance: 2 IEEE papers published, 2 works accepted, 8 featured projects, 5 live demos.</title>
+<style>
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0 !important; } .fade { opacity: 1 !important; } }
+</style>
+<rect x="1" y="1" width="1198" height="148" rx="18" fill="#fcfbf8" stroke="#dcd8cd" stroke-width="2"/>
+<text x="40" y="86" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="64" fill="#174b3b">2</text>
+<text x="94" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#202622">IEEE papers</text>
+<text x="94" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#5c655f">published · 2026</text>
+<line x1="300" y1="30" x2="300" y2="120" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="340" y="86" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="64" fill="#174b3b">2</text>
+<text x="394" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#202622">works accepted</text>
+<text x="394" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#5c655f">ICADCML · CRC Press</text>
+<line x1="600" y1="30" x2="600" y2="120" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="640" y="86" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="64" fill="#174b3b">8</text>
+<text x="694" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#202622">featured projects</text>
+<text x="694" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#5c655f">AI · data · software · 3D</text>
+<line x1="900" y1="30" x2="900" y2="120" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="940" y="86" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="64" fill="#174b3b">5</text>
+<text x="994" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#202622">live demos</text>
+<text x="994" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#5c655f">open in the browser</text>
+</svg>

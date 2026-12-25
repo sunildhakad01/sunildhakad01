@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="310" viewBox="0 0 540 310" role="img" aria-label="Seva Setu, agent-ready: AI assistants that help a citizen apply for a pension through MCP — without ever becoming the system of record. 31 / 31 persona scenarios · 159 / 159 DB checks.">
+<title>Seva Setu, agent-ready: AI assistants that help a citizen apply for a pension through MCP — without ever becoming the system of record. 31 / 31 persona scenarios · 159 / 159 DB checks.</title>
+<style>
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0 !important; } .fade { opacity: 1 !important; } }
+</style>
+<rect x="1" y="1" width="538" height="308" rx="18" fill="#171c19" stroke="#2a312d" stroke-width="2"/>
+<rect x="1" y="30" width="5" height="64" rx="2.5" fill="#8fc3ab"/>
+<text x="30" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.2" font-weight="600" fill="#8fc3ab">AGENTIC AI · MCP · EVALUATION</text>
+<rect x="438.2" y="34" width="71.8" height="26" rx="13" fill="#1d2c25"/>
+<circle cx="452.2" cy="47" r="4" fill="#8fc3ab"/>
+<text x="464.2" y="51.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" fill="#bcc2bd">LIVE</text>
+<text x="30" y="104" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="36" fill="#ebe8e0">Seva Setu, agent-ready</text>
+<text x="30" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#bcc2bd">AI assistants that help a citizen apply for a pension</text>
+<text x="30" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#bcc2bd">through MCP — without ever becoming the system of</text>
+<text x="30" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#bcc2bd">record.</text>
+<text x="30" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#8fc3ab">◆  31 / 31 persona scenarios · 159 / 159 DB checks</text>
+<rect x="30.0" y="252" width="71.7" height="30" rx="15" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+<text x="65.8" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#bcc2bd">Python</text>
+<rect x="109.7" y="252" width="63.8" height="30" rx="15" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+<text x="141.6" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#bcc2bd">Flask</text>
+<rect x="181.4" y="252" width="47.9" height="30" rx="15" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+<text x="205.4" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#bcc2bd">MCP</text>
+<rect x="237.3" y="252" width="63.8" height="30" rx="15" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+<text x="269.2" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#bcc2bd">OAuth</text>
+<rect x="309.0" y="252" width="103.5" height="30" rx="15" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+<text x="360.8" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#bcc2bd">PostgreSQL</text>
+<rect x="420.5" y="252" width="71.7" height="30" rx="15" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+<text x="456.4" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#bcc2bd">Docker</text>
+</svg>

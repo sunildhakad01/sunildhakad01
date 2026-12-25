@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="310" viewBox="0 0 540 310" role="img" aria-label="MediVault: Patient-controlled health records with AI-Vaidya, a consent-aware clinical retrieval assistant. 12 / 13 lab-validation items met · synthetic data.">
+<title>MediVault: Patient-controlled health records with AI-Vaidya, a consent-aware clinical retrieval assistant. 12 / 13 lab-validation items met · synthetic data.</title>
+<style>
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0 !important; } .fade { opacity: 1 !important; } }
+</style>
+<rect x="1" y="1" width="538" height="308" rx="18" fill="#fcfbf8" stroke="#dcd8cd" stroke-width="2"/>
+<rect x="1" y="30" width="5" height="64" rx="2.5" fill="#174b3b"/>
+<text x="30" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.2" font-weight="600" fill="#174b3b">HEALTHCARE AI · RETRIEVAL · SECURITY</text>
+<rect x="410.0" y="34" width="100.0" height="26" rx="13" fill="#efe6d9"/>
+<text x="422.0" y="51.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" fill="#47504b">PROTOTYPE</text>
+<text x="30" y="104" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="36" fill="#202622">MediVault</text>
+<text x="30" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#47504b">Patient-controlled health records with AI-Vaidya, a</text>
+<text x="30" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#47504b">consent-aware clinical retrieval assistant.</text>
+<text x="30" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#174b3b">◆  12 / 13 lab-validation items met · synthetic data</text>
+<rect x="30.0" y="252" width="95.5" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="77.8" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">Express 5</text>
+<rect x="133.6" y="252" width="103.5" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="185.3" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">Next.js 15</text>
+<rect x="245.1" y="252" width="135.3" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="312.7" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">PostgreSQL RLS</text>
+<rect x="388.4" y="252" width="47.9" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="412.3" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">RAG</text>
+</svg>

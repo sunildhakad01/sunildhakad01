@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="310" viewBox="0 0 540 310" role="img" aria-label="Image captioning: A DenseNet201 encoder and bidirectional LSTM decoder that describe a photograph in one sentence. Best validation loss 3.27 · greedy and beam search.">
+<title>Image captioning: A DenseNet201 encoder and bidirectional LSTM decoder that describe a photograph in one sentence. Best validation loss 3.27 · greedy and beam search.</title>
+<style>
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dashoffset: 0 !important; } .fade { opacity: 1 !important; } }
+</style>
+<rect x="1" y="1" width="538" height="308" rx="18" fill="#fcfbf8" stroke="#dcd8cd" stroke-width="2"/>
+<rect x="1" y="30" width="5" height="64" rx="2.5" fill="#174b3b"/>
+<text x="30" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.2" font-weight="600" fill="#174b3b">DEEP LEARNING · VISION + LANGUAGE</text>
+<rect x="376.3" y="34" width="133.7" height="26" rx="13" fill="#efe6d9"/>
+<text x="388.3" y="51.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" fill="#47504b">TRAINED MODEL</text>
+<text x="30" y="104" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="36" fill="#202622">Image captioning</text>
+<text x="30" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#47504b">A DenseNet201 encoder and bidirectional LSTM decoder</text>
+<text x="30" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#47504b">that describe a photograph in one sentence.</text>
+<text x="30" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#174b3b">◆  Best validation loss 3.27 · greedy and beam search</text>
+<rect x="30.0" y="252" width="79.7" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="69.8" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">PyTorch</text>
+<rect x="117.7" y="252" width="55.8" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="145.6" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">CUDA</text>
+<rect x="181.4" y="252" width="111.5" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="237.2" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">DenseNet201</text>
+<rect x="300.9" y="252" width="71.7" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="336.8" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">BiLSTM</text>
+<rect x="380.6" y="252" width="95.5" height="30" rx="15" fill="none" stroke="#dcd8cd" stroke-width="1.5"/>
+<text x="428.4" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#47504b">Streamlit</text>
+</svg>
