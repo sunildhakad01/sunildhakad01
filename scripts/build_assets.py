@@ -124,8 +124,8 @@ def header(t: dict) -> str:
 GLANCE = [
     ("2", "IEEE papers", "published · 2026"),
     ("2", "works accepted", "ICADCML · CRC Press"),
-    ("8", "featured projects", "AI · data · software · 3D"),
-    ("5", "live demos", "open in the browser"),
+    ("9", "featured projects", "AI · data · software · 3D"),
+    ("6", "live demos", "open in the browser"),
 ]
 
 
@@ -140,7 +140,7 @@ def glance(t: dict) -> str:
         parts.append(f'<text x="{x:.0f}" y="86" font-family="{SERIF}" font-size="64" fill="{t["accent"]}">{num}</text>')
         parts.append(f'<text x="{x+54:.0f}" y="68" font-family="{SANS}" font-size="20" font-weight="600" fill="{t["ink"]}">{escape(label)}</text>')
         parts.append(f'<text x="{x+54:.0f}" y="94" font-family="{SANS}" font-size="15.5" fill="{t["ink3"]}">{escape(sub)}</text>')
-    return svg(w, h, "\n".join(parts), "At a glance: 2 IEEE papers published, 2 works accepted, 8 featured projects, 5 live demos.")
+    return svg(w, h, "\n".join(parts), "At a glance: 2 IEEE papers published, 2 works accepted, 9 featured projects, 6 live demos.")
 
 
 # ---------------------------------------------------------------- project cards
@@ -150,6 +150,10 @@ PROJECTS = [
          line="AI assistants that help a citizen apply for a pension through MCP — without ever becoming the system of record.",
          metric="31 / 31 persona scenarios · 159 / 159 DB checks", status="LIVE",
          chips=["Python", "Flask", "MCP", "OAuth", "PostgreSQL", "Docker"]),
+    dict(id="pharmatrix", domain="GRAPH NEURAL NETWORKS · DRUG DISCOVERY", title="PharMatrix",
+         line="Drug-drug interaction prediction over a biomedical knowledge graph, with the trained model running entirely in the browser.",
+         metric="AUROC 0.9621 vs 0.9343 best baseline", status="LIVE",
+         chips=["PyTorch", "R-GCN", "ONNX Web", "RDKit", "React"]),
     dict(id="medivault", domain="HEALTHCARE AI · RETRIEVAL · SECURITY", title="MediVault",
          line="Patient-controlled health records with AI-Vaidya, a consent-aware clinical retrieval assistant.",
          metric="12 / 13 lab-validation items met · synthetic data", status="PROTOTYPE",

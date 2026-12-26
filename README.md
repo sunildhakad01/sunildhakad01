@@ -31,43 +31,50 @@ on, and write the result down even when it falls short.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://sunildhakad01.github.io/PharMatrix/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pharmatrix-dark.svg"><img src="./assets/card-pharmatrix-light.svg" width="100%" alt="PharMatrix: drug-drug interaction prediction over a biomedical knowledge graph, with the trained graph neural network running entirely in the browser. AUROC 0.9621 against 0.9343 for the best classical baseline."></picture></a>
+<p align="center"><a href="https://sunildhakad01.github.io/PharMatrix/"><b>Live demo</b></a> · <a href="https://github.com/sunildhakad01/PharMatrix/blob/main/docs/technical_report.md">Technical report</a> · <a href="https://github.com/sunildhakad01/PharMatrix">Code</a><br><sub>Drug degree alone scores 0.9229; on unseen drugs the model does not generalise.</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://sunildhakad01.github.io/work/seva-setu/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-seva-setu-dark.svg"><img src="./assets/card-seva-setu-light.svg" width="100%" alt="Seva Setu, agent-ready: AI assistants that help a citizen apply for a pension through MCP. 31 of 31 persona scenarios and 159 of 159 database checks pass on the live deployment."></picture></a>
 <p align="center"><a href="https://35-224-187-195.sslip.io/"><b>Live demo</b></a> · <a href="https://sunildhakad01.github.io/work/seva-setu/">Case study</a> · <a href="https://github.com/sunildhakad01/sewasetu-assistant">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://sunildhakad01.github.io/work/medivault/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-medivault-dark.svg"><img src="./assets/card-medivault-light.svg" width="100%" alt="MediVault: patient-controlled health records with AI-Vaidya, a consent-aware clinical retrieval assistant. 12 of 13 lab-validation items met, on synthetic data."></picture></a>
 <p align="center"><a href="https://sunildhakad01.github.io/work/medivault/"><b>Case study</b></a> · <a href="https://github.com/sunildhakad01/MediVault-AI-Integrated-health">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/sunildhakad01/SentiNel"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sentinel-dark.svg"><img src="./assets/card-sentinel-light.svg" width="100%" alt="SentiNel: fraud detection that adapts when fraud patterns change, with online learning, drift detection on delayed labels and gated retraining. After sudden drift, PR-AUC is 0.434 against 0.093 for a frozen model."></picture></a>
 <p align="center"><a href="https://sunildhakad01.github.io/SentiNel/"><b>Live demo</b></a> · <a href="https://github.com/sunildhakad01/SentiNel">Code</a><br><sub>Payments and costs are simulated. With recurring drift it cost 7% more than the frozen model.</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/sunildhakad01/EpiSense"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-episense-dark.svg"><img src="./assets/card-episense-light.svg" width="100%" alt="EpiSense: monthly dengue forecasts for Kerala's 14 districts. 24% lower RMSE than a same-as-last-month baseline over 336 walk-forward forecasts."></picture></a>
 <p align="center"><a href="https://sunildhakad01-episense-app-q7mhup.streamlit.app/"><b>Live demo</b></a> · <a href="https://github.com/sunildhakad01/EpiSense">Code</a><br><sub>The gain comes from 2024; in 2025 the baseline was slightly ahead.</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://sunildhakad01.github.io/work/image-captioning/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-image-captioning-dark.svg"><img src="./assets/card-image-captioning-light.svg" width="100%" alt="Image captioning: a DenseNet201 encoder and bidirectional LSTM decoder that describe a photograph in one sentence. Best validation loss 3.27."></picture></a>
 <p align="center"><a href="https://sunildhakad01.github.io/work/image-captioning/"><b>Case study</b></a> · <a href="https://github.com/sunildhakad01/Automatic_image_captioning_project_CNN_LSTM">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/sunildhakad01/Dhakad-trading"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dhakad-trading-dark.svg"><img src="./assets/card-dhakad-trading-light.svg" width="100%" alt="Dhakad Pro Trading: options analytics for NSE and BSE that reports only out-of-sample, cost-adjusted backtests. No returns are claimed; live orders are off by default."></picture></a>
 <p align="center"><a href="https://github.com/sunildhakad01/Dhakad-trading"><b>Code</b></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://sunildhakad01.github.io/Somato3D/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-somato3d-dark.svg"><img src="./assets/card-somato3d-light.svg" width="100%" alt="Somato3D: a browser-based 3D anatomy atlas with layer toggles, cross-section slicing and 876 exercises mapped to muscles."></picture></a>
 <p align="center"><a href="https://sunildhakad01.github.io/Somato3D/"><b>Live demo</b></a> · <a href="https://github.com/sunildhakad01/Somato3D">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://sunildhakad01.github.io/StockGyan--Stock-price-prediction-using-ML/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-stockgyan-dark.svg"><img src="./assets/card-stockgyan-light.svg" width="100%" alt="StockGyan: a React dashboard for stock trends and forecast views, built as an interface prototype. Prices and forecasts are simulated."></picture></a>
 <p align="center"><a href="https://sunildhakad01.github.io/StockGyan--Stock-price-prediction-using-ML/"><b>Live demo</b></a> · <a href="https://github.com/sunildhakad01/StockGyan--Stock-price-prediction-using-ML">Code</a></p>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
